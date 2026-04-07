@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Q5_Assignment</string>
+    <string name="compose_email">Compose Email</string>
+    <string name="recipient_email">Recipient Email</string>
+    <string name="subject">Subject</string>
+    <string name="message_body">Message Body</string>
+    <string name="send_email">Send Email</string>
+    <string name="check_inbox_receive">Check Inbox (Receive)</string>
+</resources>

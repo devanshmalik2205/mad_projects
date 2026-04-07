@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Q6_Assignment</string>
+    <string name="make_phone_call">Make Phone Call</string>
+    <string name="enter_phone_number">Enter Phone Number</string>
+    <string name="phone_call_demo">Phone Call Demo</string>
+</resources>

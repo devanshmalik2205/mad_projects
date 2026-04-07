@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Q3_Assignment</string>
+    <string name="accelerometer_nwaiting_for_data">Accelerometer:\nWaiting for data...</string>
+    <string name="proximity_nwaiting_for_data">Proximity:\nWaiting for data...</string>
+    <string name="light_nwaiting_for_data">Light:\nWaiting for data...</string>
+</resources>
